@@ -1,6 +1,6 @@
 # Yi Outdoor Security Camera
 
-This is a repo used to build custom Yi Outdoor Security Camera
+This is a repo used to build custom Yi Outdoor Security Camera. Based on [this repo](https://github.com/shadow-1/yi-hack-v3)
 
 ***
 
