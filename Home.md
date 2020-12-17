@@ -17,6 +17,14 @@ Driveway Camera                                                   |  Frontdoor C
 
 ***
 
+### Recordings
+
+Recordings are stored on the Camera at dir: `/tmp/sd/record/<DATE_FORMAT>`
+
+Example DATE_FORMAT: 2020Y10M01D13H
+
+***
+
 ### Uploading Footage To Google Drive
 
 Each Camera has ftp enabled to allow files to be transferred between the Camera and another device. This is controlled via the MagicMirror repo, where there is a script scheduled via crontab to get recent files from the camera.
@@ -51,3 +59,10 @@ It is manually triggered `./footageRetentionPolicy.sh` and runs indefinitely.
 [footageRetentionPolicy.sh script](https://github.com/micklay93/SecurityCamera/blob/main/Scripts/footageRetentionPolicy.sh)
 
 Improvements can be made to add this script to the camera `startup.sh` script, which is executed after the camera has booted up from within the named `yi-hack-v3`
+
+To see if the process is running:
+* `ps -ef | grep footage`
+
+
+To kill the running process:
+* `kill <PID from above>`
