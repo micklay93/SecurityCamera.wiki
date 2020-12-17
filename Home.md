@@ -9,8 +9,9 @@ This is a repo used to build custom Yi Outdoor Security Camera
 * [Desktop App](https://www2.yitechnology.com/yi-home-pc-app)
 * [Mobile App](https://play.google.com/store/apps/details?id=com.ants360.yicamera.international&hl=en_GB&gl=US)
 
-DrivewayCam             |  FrontdoorCam
-:----------------------:|:-------------------------:
+Example screenshots:
+Driveway Camera                                                   |  Frontdoor Camera
+:----------------------------------------------------------------:|:------------------------------------------------------------------:
 [ ![DrivewayCam](images/DrivewayCam.jpg) ](images/DrivewayCam.jpg)| [ ![Frontdoor](images/FrontdoorCam.jpg) ](images/FrontdoorCam.jpg)
 
 
