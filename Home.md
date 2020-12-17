@@ -11,11 +11,7 @@ This is a repo used to build custom Yi Outdoor Security Camera
 
 DrivewayCam             |  FrontdoorCam
 :----------------------:|:-------------------------:
-![DrivewayCam](images/DrivewayCam.jpg)  |  ![Frontdoor](images/Frontdoor.jpg
-
-[ ![DrivewayCam](images/DrivewayCam.jpg) ](images/DrivewayCam.jpg) 
-
-[ ![Frontdoor](images/Frontdoor.jpg) ](images/Frontdoor.jpg)
+![DrivewayCam](images/DrivewayCam.jpg)  |  ![Frontdoor](images/FrontdoorCame.jpg
 
 
 ***
