@@ -4,7 +4,7 @@ This is a repo used to build custom Yi Outdoor Security Camera. Based on [this r
 
 ***
 
-### Viewing
+### Viewing :tv:
 
 * [Desktop App](https://www2.yitechnology.com/yi-home-pc-app)
 * [Mobile App](https://play.google.com/store/apps/details?id=com.ants360.yicamera.international&hl=en_GB&gl=US)
@@ -21,7 +21,7 @@ Driveway Camera Night                                             |  Frontdoor C
 
 ***
 
-### Recordings
+### Recordings :movie_camera:
 
 Recordings are stored on the Camera at dir: `/tmp/sd/record/<DATE_FORMAT>`
 
@@ -29,7 +29,7 @@ Example DATE_FORMAT: 2020Y10M01D13H
 
 ***
 
-### Uploading Footage To Google Drive
+### Uploading Footage To Google Drive :arrow_up:
 
 Each Camera has ftp enabled to allow files to be transferred between the Camera and another device. This is controlled via the [MagicMirror](https://github.com/micklay93/MagicMirror/wiki#security-camera) repo, where there is a script scheduled via crontab to get recent files from the camera.
 These files are then uploaded to a Cloud Storage provider such as Google Drive via [rclone](https://rclone.org/drive/).
@@ -56,7 +56,7 @@ rclone copy /home/pi/Camera/<PRIVATE_CAMERA_IP>/tmp/sd/record/ GoogleDrive:CCTV/
 
 ***
 
-### Deleting Footage On Camera Device
+### Deleting Footage On Camera Device :toilet:
 
 There is a script that is manually put on the camera in the home dir. 
 It is manually triggered `./footageRetentionPolicy.sh` and runs indefinitely.
