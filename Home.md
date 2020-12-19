@@ -20,6 +20,10 @@ Driveway Camera Night                                             |  Frontdoor C
 
 
 ***
+### File System
+The hack runs from a startup.sh script located in: `/home/yi-hack-v3`
+
+***
 
 ### Recordings :movie_camera:
 
