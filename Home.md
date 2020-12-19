@@ -31,7 +31,7 @@ Example DATE_FORMAT: 2020Y10M01D13H
 
 ### Uploading Footage To Google Drive :arrow_up:
 
-Each Camera has ftp enabled to allow files to be transferred between the Camera and another device. This is controlled via the [MagicMirror](https://github.com/micklay93/MagicMirror/wiki#security-camera) repo, where there is a script scheduled via crontab to get recent files from the camera.
+Each Camera has ftp enabled to allow files to be transferred between the Camera and another device. This is controlled via the [MagicMirror](https://github.com/micklay93/MagicMirror/wiki#security-camera-video_camera) repo, where there is a script scheduled via crontab to get recent files from the camera.
 These files are then uploaded to a Cloud Storage provider such as Google Drive via [rclone](https://rclone.org/drive/).
 
 ##### Crontab Schedule & Script Running on MagicMirror Pi to Get Footage From Cameras:
