@@ -62,16 +62,13 @@ rclone copy /home/pi/Camera/<PRIVATE_CAMERA_IP>/tmp/sd/record/ GoogleDrive:CCTV/
 
 ### Deleting Footage On Camera Device :toilet:
 
-There is a script that is manually put on the camera in the home dir. 
-It is manually triggered `./footageRetentionPolicy.sh` and runs indefinitely.
+There is a script that is manually put on the camera in `/etc/init.d`. 
+It is triggered by the `/etc/init.d/rcS` script due to its name beginning with S99 `S99footageRetentionPolicy` and runs indefinitely.
 
 [footageRetentionPolicy.sh script](https://github.com/micklay93/SecurityCamera/blob/main/Scripts/footageRetentionPolicy.sh)
 
-Improvements can be made to add this script to the camera `startup.sh` script, which is executed after the camera has booted up from within the named `yi-hack-v3`
-
 To see if the process is running:
 * `ps -ef | grep footage`
-
 
 To kill the running process:
 * `kill <PID from above>`
