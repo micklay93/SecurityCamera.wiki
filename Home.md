@@ -21,8 +21,8 @@ Driveway Camera Night                                             |  Frontdoor C
 
 ***
 ### File System
-The hack runs from a startup.sh script located in: `/home/yi-hack-v3`
-
+- The hack runs from a startup.sh script located in: `/home/yi-hack-v3`
+- /ect/init.d/rcS runs a bunch of scripts on startup. As long as the script in `/ect/init.d` starts with S<0-99>. The `S` means run on startup, and the number priority, 0 being highest.
 ***
 
 ### Recordings :movie_camera:
