@@ -39,7 +39,7 @@ Each Camera has ftp enabled to allow files to be transferred between the Camera 
 These files are then uploaded to a Cloud Storage provider such as Google Drive via [rclone](https://rclone.org/drive/).
 
 ##### Crontab Schedule & Script Running on MagicMirror Pi to Get Footage From Cameras:
-`0 * * * * /home/pi/Camera/downloadDailyFootage.sh`
+`0 * * * * /home/pi/SecurityCameras/downloadDailyFootage.sh`
 
 `downloadDailyFootage.sh`
 
